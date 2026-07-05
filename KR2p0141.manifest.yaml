@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0141_001.yaml, hash: 'sha256:9eaac957b2987fa78601a1e50bfbd6ad079c10fd7a34ac3d013bf2e333b1d457'}
+  - {seq: 1, filename: KR2p0141_001.yaml, hash: 'sha256:98fee8f84531259a55ee7af4daa4cccd7d55c3a610cb618c54eb8c47e5993026'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0141_001.markers.yaml, hash: 'sha256:4c8e65f4fb792c6953eb0b299f1716b6f789b5aaf727b76917c09bf495d655f0'}
+  - {seq: 1, role: markers, filename: assets/KR2p0141_001.markers.yaml, hash: 'sha256:42c554e8aefcfe196af3f896eda9fcee8025ece576ce1648fb65453f8da02624'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,7 +30,4 @@ table_of_contents:
   label: 睡虎地秦墓竹簡秦律雜抄
   type: section
   level: 1
-hash: sha256:3f744d1d3099b737a0adc6737570ac63bff44eea3d5ea86db8fb597c0fd85d38
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:98ca6e740fc9fde0448e35ad60c1c44f057c52b9ecad8270d1c9bc4f9ff0e3af
